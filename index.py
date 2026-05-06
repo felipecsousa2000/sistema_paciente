@@ -17,7 +17,7 @@ abas.add(aba1, text="Cadastro")
 
 #aba2 - Tabela
 aba2 = Frame(abas)
-abas.add(aba2, text="Clientes Cadastrados")
+abas.add(aba2, text="Cadastro de Paciente")
 
 #Função Cadastrar
 def cadastrar():
